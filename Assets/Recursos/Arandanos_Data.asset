@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 05ba3bedde8646945a6e1d371c7cbaeb, type: 3}
+  m_Name: Arandanos_Data
+  m_EditorClassIdentifier: 
+  idCultivo: arandano
+  nombreCultivo: Arandano
+  spriteFase1_Creciendo: {fileID: 21300000, guid: 06bb59e4a51b5e84aa0758470d609d50, type: 3}
+  spriteFase2_Listo: {fileID: 21300000, guid: cae4c5b234ee4e945aaea5f28744d3eb, type: 3}
+  iconoInventario: {fileID: 21300000, guid: 2469cc8b750cbc749a59fb0b504a90d6, type: 3}
+  precioCompraSemilla: 60
+  tiempoBaseCrecimiento: 30
+  precioVentaBase: 45
+  cantidadMinima: 2
+  cantidadMaxima: 4
+  probabilidadSemilla: 10

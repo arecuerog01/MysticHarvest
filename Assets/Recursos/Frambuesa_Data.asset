@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 05ba3bedde8646945a6e1d371c7cbaeb, type: 3}
+  m_Name: Frambuesa_Data
+  m_EditorClassIdentifier: 
+  idCultivo: frambuesa
+  nombreCultivo: Frambuesa
+  spriteFase1_Creciendo: {fileID: 21300000, guid: 33723f3c99a38cc46b28b8e918931072, type: 3}
+  spriteFase2_Listo: {fileID: 21300000, guid: 817d8ef590a005c4db5e3fe9f2e0391c, type: 3}
+  iconoInventario: {fileID: 21300000, guid: 2457e8dbab8e51b42a6e1de4f9c41551, type: 3}
+  precioCompraSemilla: 120
+  tiempoBaseCrecimiento: 40
+  precioVentaBase: 80
+  cantidadMinima: 3
+  cantidadMaxima: 5
+  probabilidadSemilla: 10

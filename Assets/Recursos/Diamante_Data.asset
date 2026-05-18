@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 05ba3bedde8646945a6e1d371c7cbaeb, type: 3}
+  m_Name: Diamante_Data
+  m_EditorClassIdentifier: 
+  idCultivo: diamante
+  nombreCultivo: Diamante
+  spriteFase1_Creciendo: {fileID: 21300000, guid: ceb3f80a98a21684695cdd55f1580765, type: 3}
+  spriteFase2_Listo: {fileID: 21300000, guid: 8671ef943ba4c174fa5279c4aee1ef0d, type: 3}
+  iconoInventario: {fileID: 21300000, guid: 2d99ca7b8493c3e42a9ddc6eaa9bc300, type: 3}
+  precioCompraSemilla: 2
+  tiempoBaseCrecimiento: 40
+  precioVentaBase: 400
+  cantidadMinima: 1
+  cantidadMaxima: 1
+  probabilidadSemilla: 10

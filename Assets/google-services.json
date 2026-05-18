@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "370463488460",
+    "project_id": "mysticharvest-c3acf",
+    "storage_bucket": "mysticharvest-c3acf.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:370463488460:android:3bbb688b87de70c9f58569",
+        "android_client_info": {
+          "package_name": "com.mysticharvest.game"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDKkvFcG5p_zmK2XfTm-XgSkPBk5Rbovh0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

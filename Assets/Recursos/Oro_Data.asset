@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 05ba3bedde8646945a6e1d371c7cbaeb, type: 3}
+  m_Name: Oro_Data
+  m_EditorClassIdentifier: 
+  idCultivo: oro
+  nombreCultivo: Oro
+  spriteFase1_Creciendo: {fileID: 21300000, guid: ceb3f80a98a21684695cdd55f1580765, type: 3}
+  spriteFase2_Listo: {fileID: 21300000, guid: 6ab2cec7616eac644a790d22a9b5b739, type: 3}
+  iconoInventario: {fileID: 21300000, guid: 50d7ad959e8e9e444a59ff78a11a51a3, type: 3}
+  precioCompraSemilla: 2
+  tiempoBaseCrecimiento: 30
+  precioVentaBase: 40
+  cantidadMinima: 1
+  cantidadMaxima: 2
+  probabilidadSemilla: 10

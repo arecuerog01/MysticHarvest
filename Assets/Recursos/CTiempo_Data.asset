@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 05ba3bedde8646945a6e1d371c7cbaeb, type: 3}
+  m_Name: CTiempo_Data
+  m_EditorClassIdentifier: 
+  idCultivo: cristal _de_tiempo
+  nombreCultivo: Cristal del tiempo
+  spriteFase1_Creciendo: {fileID: 21300000, guid: ceb3f80a98a21684695cdd55f1580765, type: 3}
+  spriteFase2_Listo: {fileID: 21300000, guid: dfb83ecd72b404a4cae3ebfbe9f6db9a, type: 3}
+  iconoInventario: {fileID: 21300000, guid: c0f8d262ad2d5c6428bf0e4b325bc971, type: 3}
+  precioCompraSemilla: 2
+  tiempoBaseCrecimiento: 90
+  precioVentaBase: 3000
+  cantidadMinima: 1
+  cantidadMaxima: 3
+  probabilidadSemilla: 10
